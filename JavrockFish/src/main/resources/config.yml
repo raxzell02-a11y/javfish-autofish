@@ -1,0 +1,117 @@
+# Pengaturan Utama JavrockFish v1.2.1 (Termasuk Auto Fish & Konsumsi Umpan per Tier)
+settings:
+  require-zone: true
+  check-bobber-zone: true
+  consume-bait-on-cast: true
+  bait-price-per-unit: 15.0
+  # Jumlah umpan yang dikonsumsi per lemparan berdasarkan tier pancingan
+  bait-cost-by-rod-tier:
+    1: 1
+    2: 2
+    3: 3
+    4: 4
+  gui-title-main: <gradient:#0A2472:#00D2FF>ᴊᴀᴠʀᴏᴄᴋ ꜰɪꜱʜɪɴɢ</gradient>
+  gui-title-fish: <gradient:#FF8008:#FFC837>ᴅᴀꜰᴛᴀʀ ɪᴋᴀɴ ʟᴀɴɢᴋᴀ</gradient>
+
+autofish:
+  reel-delay-ticks: 2
+  recast-delay-ticks: 15
+  keep-aim: true
+  messages:
+    prefix: "<gradient:#0A2472:#00D2FF><bold>ᴊᴀᴠʀᴏᴄᴋꜰɪsʜ</bold></gradient> <dark_gray>»</dark_gray> "
+    enabled: "<green>Auto Fish diaktifkan! <gray>Lempar pancing sekali, sisanya otomatis sesuai tier umpan.</gray></green>"
+    disabled: "<yellow>Auto Fish dinonaktifkan.</yellow>"
+    out-of-bait: "<red>Auto Fish dihentikan: umpan tidak cukup untuk tier pancingan ini.</red>"
+    no-permission: "<red>Kamu tidak memiliki izin untuk perintah ini.</red>"
+    player-only: "<red>Perintah ini hanya bisa digunakan oleh pemain.</red>"
+    usage: "<yellow>Gunakan: <white>/fishauto <on|off></white></yellow>"
+    reloaded: "<green>Konfigurasi JavrockFish berhasil dimuat ulang.</green>"
+
+upgrade-item:
+  material: HEART_OF_THE_SEA
+  name: ᴍᴜᴛɪᴀʀᴀ ᴀʀᴜꜱ
+  gradient-start: '#00F5D4'
+  gradient-end: '#7B2CBF'
+  drop-chance: 0.18
+  bonus-chance-per-tier: 0.04
+  lore:
+    - ʙᴀʜᴀɴ ᴛᴇᴍᴘᴀ ᴘᴀɴᴄɪɴɢᴀɴ
+    - ────────────────────
+    - ʙᴜᴛɪʀᴀɴ ᴋʀɪꜱᴛᴀʟ ʏᴀɴɢ ᴛᴇʀʙᴇɴᴛᴜᴋ ᴅᴀʀɪ
+    - ᴘᴜꜱᴀʀᴀɴ ᴀɪʀ ᴛᴇʀᴅᴀʟᴀᴍ ᴊᴀᴠʀᴏᴄᴋ.
+    - ────────────────────
+    - ᴛᴜᴋᴀʀᴋᴀɴ ᴅɪ ᴘᴀɴᴅᴀɪ ᴘᴀɴᴄɪɴɢ (/ꜰɪꜱʜɴᴘᴄ)
+
+npc:
+  name: <gradient:#00F5D4:#00BBF9>ᴘᴀɴᴅᴀɪ ᴘᴀɴᴄɪɴɢ ᴊᴀᴠʀᴏᴄᴋ</gradient>
+  trade-title: <gradient:#00F5D4:#7B2CBF>ᴜᴘɢʀᴀᴅᴇ ᴘᴀɴᴄɪɴɢᴀɴ</gradient>
+  upgrade-costs:
+    tier-1-to-2: 10
+    tier-2-to-3: 25
+    tier-3-to-4: 50
+
+fishing-zone:
+  enabled: true
+  world: fish
+  pos1:
+    x: 40
+    y: 100
+    z: -45
+  pos2:
+    x: -25
+    y: 61
+    z: 30
+
+rods:
+  '1':
+    name: ᴘᴀɴᴄɪɴɢᴀɴ ᴋᴀʏᴜ
+    gradient-start: '#A8E063'
+    gradient-end: '#56AB2F'
+    price: 10000.0
+    luck-level: 1
+    lure-level: 1
+    rare-bonus-chance: 0.05
+    bait-cost: 1
+    lore:
+      - ᴛɪᴇʀ 1 - ᴘᴇᴍᴜʟᴀ (ʙᴇʟɪ ᴀᴡᴀʟ)
+      - 'ʙᴏɴᴜꜱ ɪᴋᴀɴ ʟᴀɴɢᴋᴀ: +5%'
+      - ᴜɴʙʀᴇᴀᴋᴀʙʟᴇ • ɴᴏ ᴇɴᴄʜᴀɴᴛ / ᴀɴᴠɪʟ
+  '2':
+    name: ᴘᴀɴᴄɪɴɢᴀɴ ʙᴇꜱɪ
+    gradient-start: '#2193B0'
+    gradient-end: '#6DD5ED'
+    price: 2500.0
+    luck-level: 2
+    lure-level: 2
+    rare-bonus-chance: 0.12
+    bait-cost: 2
+    lore:
+      - ᴛɪᴇʀ 2 - ᴛʀᴀᴅᴇ ᴜᴘɢʀᴀᴅᴇ
+      - 'ʙᴏɴᴜꜱ ɪᴋᴀɴ ʟᴀɴɢᴋᴀ: +12%'
+      - ᴜɴʙʀᴇᴀᴋᴀʙʟᴇ • ɴᴏ ᴇɴᴄʜᴀɴᴛ / ᴀɴᴠɪʟ
+  '3':
+    name: ᴘᴀɴᴄɪɴɢᴀɴ ʙᴇʀʟɪᴀɴ
+    gradient-start: '#8E2DE2'
+    gradient-end: '#4A00E0'
+    price: 10000.0
+    luck-level: 3
+    lure-level: 3
+    rare-bonus-chance: 0.22
+    bait-cost: 3
+    lore:
+      - ᴛɪᴇʀ 3 - ᴛʀᴀᴅᴇ ᴜᴘɢʀᴀᴅᴇ
+      - 'ʙᴏɴᴜꜱ ɪᴋᴀɴ ʟᴀɴɢᴋᴀ: +22%'
+      - ᴜɴʙʀᴇᴀᴋᴀʙʟᴇ • ɴᴏ ᴇɴᴄʜᴀɴᴛ / ᴀɴᴠɪʟ
+  '4':
+    name: ᴘᴀɴᴄɪɴɢᴀɴ ᴍʏᴛʜɪᴄᴀʟ
+    gradient-start: '#FF512F'
+    gradient-end: '#F09819'
+    price: 35000.0
+    luck-level: 4
+    lure-level: 4
+    rare-bonus-chance: 0.35
+    bait-cost: 4
+    lore:
+      - ᴛɪᴇʀ 4 - ᴛʀᴀᴅᴇ ᴜᴘɢʀᴀᴅᴇ
+      - 'ʙᴏɴᴜꜱ ɪᴋᴀɴ ʟᴀɴɢᴋᴀ: +35%'
+      - ᴜɴʙʀᴇᴀᴋᴀʙʟᴇ • ɴᴏ ᴇɴᴄʜᴀɴᴛ / ᴀɴᴠɪʟ

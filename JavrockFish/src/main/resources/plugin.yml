@@ -1,0 +1,22 @@
+name: JavrockFish
+version: '${project.version}'
+main: id.my.javrock.fish.JavrockFish
+api-version: '1.21'
+softdepend: [Vault]
+authors: [Javrock]
+description: Plugin memancing kustom dan auto fishing Javrock SMP
+
+commands:
+  fishauto:
+    description: Aktifkan atau matikan mode auto fishing
+    usage: /<command> [on|off|reload]
+    aliases: [autofish]
+    permission: javrockfish.autofish
+
+permissions:
+  javrockfish.autofish:
+    description: Mengizinkan penggunaan /fishauto
+    default: true
+  javrockfish.admin:
+    description: Mengizinkan reload konfigurasi JavrockFish
+    default: op
